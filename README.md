@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chirp 
 
 React + TypeScript + TanStack Router + Tailwind.
@@ -27,3 +28,7 @@ function names and return types and the rest of the app needs no changes.
 | `createTweet(content)` | `POST /tweets` |
 | `updateTweet(id, content)` | `PATCH /tweets/:id` |
 | `deleteTweet(id)` | `DELETE /tweets/:id` |
+=======
+# ChirpApp
+Chirp – A Twitter-like social media app built with React, TypeScript &amp; Tailwind CSS. Post chirps, follow users, like &amp; reply.
+>>>>>>> 597c3589c9d8eac45b776a00bc2dff5a9c29cbc6
